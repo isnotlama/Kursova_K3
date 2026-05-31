@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\K3_Kursova\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|c:\\users\\user\\source\\repos\\k3_kursova\\k3_kursova\\editpersonnelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\editpersonnelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\addpersonnelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\addpersonnelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\addpersonnelwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\addpersonnelwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\editvehiclewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\editvehiclewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\editvehiclewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\editvehiclewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|C:\\Users\\User\\source\\repos\\K3_Kursova\\k3_kursova\\editpersonnelwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83817E51-3B28-4BD6-8370-C12CB4D3A432}|K3_Kursova\\K3_Kursova.csproj|solutionrelative:k3_kursova\\editpersonnelwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 255,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditVehicleWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditVehicleWindow.xaml.cs",
+              "RelativeDocumentMoniker": "K3_Kursova\\EditVehicleWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditVehicleWindow.xaml.cs",
+              "RelativeToolTip": "K3_Kursova\\EditVehicleWindow.xaml.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAADwv2QAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:26:21.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditVehicleWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditVehicleWindow.xaml",
+              "RelativeDocumentMoniker": "K3_Kursova\\EditVehicleWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditVehicleWindow.xaml",
+              "RelativeToolTip": "K3_Kursova\\EditVehicleWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T16:26:17.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditPersonnelWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditPersonnelWindow.xaml.cs",
+              "RelativeDocumentMoniker": "K3_Kursova\\EditPersonnelWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditPersonnelWindow.xaml.cs",
+              "RelativeToolTip": "K3_Kursova\\EditPersonnelWindow.xaml.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAkwLAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T21:27:24.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditPersonnelWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditPersonnelWindow.xaml",
+              "RelativeDocumentMoniker": "K3_Kursova\\EditPersonnelWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\EditPersonnelWindow.xaml",
+              "RelativeToolTip": "K3_Kursova\\EditPersonnelWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-24T21:27:19.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddPersonnelWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\AddPersonnelWindow.xaml",
+              "RelativeDocumentMoniker": "K3_Kursova\\AddPersonnelWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\AddPersonnelWindow.xaml",
+              "RelativeToolTip": "K3_Kursova\\AddPersonnelWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-24T21:25:05.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddPersonnelWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\AddPersonnelWindow.xaml.cs",
+              "RelativeDocumentMoniker": "K3_Kursova\\AddPersonnelWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\AddPersonnelWindow.xaml.cs",
+              "RelativeToolTip": "K3_Kursova\\AddPersonnelWindow.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAmwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T21:25:02.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "K3_Kursova\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\MainWindow.xaml",
+              "RelativeToolTip": "K3_Kursova\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-22T20:59:14.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "K3_Kursova\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\K3_Kursova\\K3_Kursova\\MainWindow.xaml.cs",
+              "RelativeToolTip": "K3_Kursova\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAqwGEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T20:59:10.309Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

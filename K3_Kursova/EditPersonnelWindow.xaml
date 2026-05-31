@@ -1,0 +1,88 @@
+﻿<Window x:Class="K3_Kursova.EditPersonnelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:K3_Kursova"
+        mc:Ignorable="d"
+        Title="Редагувати військовослужбовця" Height="540" Width="520" WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">Прізвище:</Label>
+            <TextBox Name="SurnameBox" Width="320"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="1" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">Ім'я:</Label>
+            <TextBox Name="NameBox" Width="320"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="2" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">По-батькові:</Label>
+            <TextBox Name="PatronymicBox" Width="320"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="3" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">Вік:</Label>
+            <TextBox Name="AgeBox" Width="320"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="4" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">Звання:</Label>
+            <ComboBox Name="RankBox" Width="320">
+                <ComboBoxItem Content="Лейтенант"/>
+                <ComboBoxItem Content="Мол. лейтенант"/>
+                <ComboBoxItem Content="Ст. сержант"/>
+                <ComboBoxItem Content="Сержант"/>
+                <ComboBoxItem Content="Мол. сержант"/>
+                <ComboBoxItem Content="Капрал"/>
+                <ComboBoxItem Content="Солдат"/>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="5" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">Телефон:</Label>
+            <TextBox Name="PhoneBox" Width="320"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="6" Margin="0,5">
+            <Label Width="140" VerticalAlignment="Center">Особовий номер:</Label>
+            <TextBox Name="PersonalNumberBox" Width="320"/>
+        </StackPanel>
+
+        <GroupBox Header="Спеціальність та прив'язка зброї" Grid.Row="7" Margin="0,10,0,0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Orientation="Horizontal" Margin="5">
+                    <Label Width="140" VerticalAlignment="Center">Спеціальність:</Label>
+                    <TextBox Name="SpecialtyBox" Width="320"/>
+                </StackPanel>
+
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="5">
+                    <StackPanel Name="WeaponsCheckPanel" />
+                </ScrollViewer>
+            </Grid>
+        </GroupBox>
+
+        <StackPanel Grid.Row="8" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+            <Button Content="Зберегти" Width="120" Margin="10" Click="Save_Click" />
+            <Button Content="Скасувати" Width="120" Margin="10" Click="Cancel_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
